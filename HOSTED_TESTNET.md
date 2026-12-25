@@ -88,8 +88,10 @@ Frontend settings:
 VITE_ENABLE_HOSTED_WALLET=1
 VITE_CANTON_NETWORK_ID=canton:testnet
 VITE_API_BASE=/api
-VITE_CANTON_DEX_PACKAGE_ID=<deployed-package-hash>
+VITE_CANTON_DEX_PACKAGE_ID=#canton-dex:1.0.0
 ```
+`VITE_CANTON_DEX_PACKAGE_ID` is a package-name reference (`#<package-name>:<version>`), not the deployed package hash.
+
 
 The backend refuses this profile in read-only mode, on a non-testnet network,
 with the custodial RFQ relay enabled, or with missing signing/session settings.
